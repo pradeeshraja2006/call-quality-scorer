@@ -1,0 +1,297 @@
+call_id,agent_id,call_date,duration_sec,transcript,resolved
+CALL-1000,AGT-101,2025-01-01,120,"Agent: Yes, go ahead.
+Customer: Hi, my internet keeps dropping every evening. I live at 10 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user0@example.com and my number is 98765 43000.
+Agent: Okay.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: For the credit, my card is 4111 1111 1111 1111.
+Customer: Hello? Are you still there?",Yes
+CALL-1001,AGT-102,2025-01-02,157,"Agent: Good morning, thank you for calling BrightNet, this is Rahul. How may I help you today?
+Customer: Hi, I was charged twice on my last bill. I live at 11 Maple Street.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I cannot do anything about it right now.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",No
+CALL-1002,AGT-103,2025-01-03,194,"Agent: Yes, go ahead.
+Customer: Hi, my new router has not been delivered. I live at 12 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user2@example.com and my number is 98765 43002.
+Agent: Okay.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: Hello? Are you still there?",Yes
+CALL-1003,AGT-104,2025-01-04,231,"Agent: Good morning, thank you for calling BrightNet, this is Karthik. How may I help you today?
+Customer: Hi, I cannot log in to my online account. I live at 13 Maple Street.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I cannot do anything about it right now.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",No
+CALL-1004,AGT-105,2025-01-05,268,"Agent: Yes, go ahead.
+Customer: Hi, my internet keeps dropping every evening. I live at 14 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user4@example.com and my number is 98765 43004.
+Agent: Okay.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: Hello? Are you still there?",Yes
+CALL-1005,AGT-101,2025-01-06,305,"Agent: Good morning, thank you for calling BrightNet, this is Priya. How may I help you today?
+Customer: Hi, I was charged twice on my last bill. I live at 15 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user5@example.com and my number is 98765 43005.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1006,AGT-102,2025-01-07,342,"Agent: Good morning, thank you for calling BrightNet, this is Rahul. How may I help you today?
+Customer: Hi, my new router has not been delivered. I live at 16 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user6@example.com and my number is 98765 43006.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1007,AGT-103,2025-01-08,379,"Agent: Good morning, thank you for calling BrightNet, this is Anita. How may I help you today?
+Customer: Hi, I cannot log in to my online account. I live at 17 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user7@example.com and my number is 98765 43007.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1008,AGT-104,2025-01-09,416,"Agent: Good morning, thank you for calling BrightNet, this is Karthik. How may I help you today?
+Customer: Hi, my internet keeps dropping every evening. I live at 18 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user8@example.com and my number is 98765 43008.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1009,AGT-105,2025-01-10,453,"Agent: Good morning, thank you for calling BrightNet, this is Meera. How may I help you today?
+Customer: Hi, I was charged twice on my last bill. I live at 19 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user9@example.com and my number is 98765 43009.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: For the credit, my card is 4111 1111 1111 1111.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1010,AGT-101,2025-01-11,490,"Agent: Good morning, thank you for calling BrightNet, this is Priya. How may I help you today?
+Customer: Hi, my new router has not been delivered. I live at 20 Maple Street.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I cannot do anything about it right now.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",No
+CALL-1011,AGT-102,2025-01-12,127,"Agent: Yes, go ahead.
+Customer: Hi, I cannot log in to my online account. I live at 21 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user11@example.com and my number is 98765 43011.
+Agent: Okay.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: Hello? Are you still there?",Yes
+CALL-1012,AGT-103,2025-01-13,164,"Agent: Good morning, thank you for calling BrightNet, this is Anita. How may I help you today?
+Customer: Hi, my internet keeps dropping every evening. I live at 22 Maple Street.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I cannot do anything about it right now.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",No
+CALL-1013,AGT-104,2025-01-14,201,"Agent: Yes, go ahead.
+Customer: Hi, I was charged twice on my last bill. I live at 23 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user13@example.com and my number is 98765 43013.
+Agent: Okay.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: Hello? Are you still there?",Yes
+CALL-1014,AGT-105,2025-01-15,238,"Agent: Good morning, thank you for calling BrightNet, this is Meera. How may I help you today?
+Customer: Hi, my new router has not been delivered. I live at 24 Maple Street.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I cannot do anything about it right now.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",No
+CALL-1015,AGT-101,2025-01-16,275,"Agent: Good morning, thank you for calling BrightNet, this is Priya. How may I help you today?
+Customer: Hi, I cannot log in to my online account. I live at 25 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user15@example.com and my number is 98765 43015.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1016,AGT-102,2025-01-17,312,"Agent: Good morning, thank you for calling BrightNet, this is Rahul. How may I help you today?
+Customer: Hi, my internet keeps dropping every evening. I live at 26 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user16@example.com and my number is 98765 43016.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1017,AGT-103,2025-01-18,349,"Agent: Good morning, thank you for calling BrightNet, this is Anita. How may I help you today?
+Customer: Hi, I was charged twice on my last bill. I live at 27 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user17@example.com and my number is 98765 43017.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1018,AGT-104,2025-01-19,386,"Agent: Good morning, thank you for calling BrightNet, this is Karthik. How may I help you today?
+Customer: Hi, my new router has not been delivered. I live at 28 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user18@example.com and my number is 98765 43018.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: For the credit, my card is 4111 1111 1111 1111.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1019,AGT-105,2025-01-20,423,"Agent: Good morning, thank you for calling BrightNet, this is Meera. How may I help you today?
+Customer: Hi, I cannot log in to my online account. I live at 29 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user19@example.com and my number is 98765 43019.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1020,AGT-101,2025-01-21,460,"Agent: Yes, go ahead.
+Customer: Hi, my internet keeps dropping every evening. I live at 30 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user20@example.com and my number is 98765 43020.
+Agent: Okay.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: Hello? Are you still there?",Yes
+CALL-1021,AGT-102,2025-01-22,497,"Agent: Good morning, thank you for calling BrightNet, this is Rahul. How may I help you today?
+Customer: Hi, I was charged twice on my last bill. I live at 31 Maple Street.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I cannot do anything about it right now.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",No
+CALL-1022,AGT-103,2025-01-23,134,"Agent: Yes, go ahead.
+Customer: Hi, my new router has not been delivered. I live at 32 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user22@example.com and my number is 98765 43022.
+Agent: Okay.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: Hello? Are you still there?",Yes
+CALL-1023,AGT-104,2025-01-24,171,"Agent: Good morning, thank you for calling BrightNet, this is Karthik. How may I help you today?
+Customer: Hi, I cannot log in to my online account. I live at 33 Maple Street.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I cannot do anything about it right now.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",No
+CALL-1024,AGT-105,2025-01-25,208,"Agent: Yes, go ahead.
+Customer: Hi, my internet keeps dropping every evening. I live at 34 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user24@example.com and my number is 98765 43024.
+Agent: Okay.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: Hello? Are you still there?",Yes
+CALL-1025,AGT-101,2025-01-26,245,"Agent: Good morning, thank you for calling BrightNet, this is Priya. How may I help you today?
+Customer: Hi, I was charged twice on my last bill. I live at 35 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user25@example.com and my number is 98765 43025.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1026,AGT-102,2025-01-27,282,"Agent: Good morning, thank you for calling BrightNet, this is Rahul. How may I help you today?
+Customer: Hi, my new router has not been delivered. I live at 36 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user26@example.com and my number is 98765 43026.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1027,AGT-103,2025-01-28,319,"Agent: Good morning, thank you for calling BrightNet, this is Anita. How may I help you today?
+Customer: Hi, I cannot log in to my online account. I live at 37 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user27@example.com and my number is 98765 43027.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: For the credit, my card is 4111 1111 1111 1111.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1028,AGT-104,2025-01-29,356,"Agent: Good morning, thank you for calling BrightNet, this is Karthik. How may I help you today?
+Customer: Hi, my internet keeps dropping every evening. I live at 38 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user28@example.com and my number is 98765 43028.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1029,AGT-105,2025-01-30,393,"Agent: Good morning, thank you for calling BrightNet, this is Meera. How may I help you today?
+Customer: Hi, I was charged twice on my last bill. I live at 39 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user29@example.com and my number is 98765 43029.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1030,AGT-101,2025-01-31,430,"Agent: Good morning, thank you for calling BrightNet, this is Priya. How may I help you today?
+Customer: Hi, my new router has not been delivered. I live at 40 Maple Street.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I cannot do anything about it right now.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",No
+CALL-1031,AGT-102,2025-02-01,467,"Agent: Yes, go ahead.
+Customer: Hi, I cannot log in to my online account. I live at 41 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user31@example.com and my number is 98765 43031.
+Agent: Okay.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: Hello? Are you still there?",Yes
+CALL-1032,AGT-103,2025-02-02,504,"Agent: Good morning, thank you for calling BrightNet, this is Anita. How may I help you today?
+Customer: Hi, my internet keeps dropping every evening. I live at 42 Maple Street.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I cannot do anything about it right now.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",No
+CALL-1033,AGT-104,2025-02-03,141,"Agent: Yes, go ahead.
+Customer: Hi, I was charged twice on my last bill. I live at 43 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user33@example.com and my number is 98765 43033.
+Agent: Okay.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: Hello? Are you still there?",Yes
+CALL-1034,AGT-105,2025-02-04,178,"Agent: Good morning, thank you for calling BrightNet, this is Meera. How may I help you today?
+Customer: Hi, my new router has not been delivered. I live at 44 Maple Street.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I cannot do anything about it right now.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",No
+CALL-1035,AGT-101,2025-02-05,215,"Agent: Good morning, thank you for calling BrightNet, this is Priya. How may I help you today?
+Customer: Hi, I cannot log in to my online account. I live at 45 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user35@example.com and my number is 98765 43035.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1036,AGT-102,2025-02-06,252,"Agent: Good morning, thank you for calling BrightNet, this is Rahul. How may I help you today?
+Customer: Hi, my internet keeps dropping every evening. I live at 46 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user36@example.com and my number is 98765 43036.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: For the credit, my card is 4111 1111 1111 1111.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1037,AGT-103,2025-02-07,289,"Agent: Good morning, thank you for calling BrightNet, this is Anita. How may I help you today?
+Customer: Hi, I was charged twice on my last bill. I live at 47 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user37@example.com and my number is 98765 43037.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1038,AGT-104,2025-02-08,326,"Agent: Good morning, thank you for calling BrightNet, this is Karthik. How may I help you today?
+Customer: Hi, my new router has not been delivered. I live at 48 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user38@example.com and my number is 98765 43038.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1039,AGT-105,2025-02-09,363,"Agent: Good morning, thank you for calling BrightNet, this is Meera. How may I help you today?
+Customer: Hi, I cannot log in to my online account. I live at 49 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user39@example.com and my number is 98765 43039.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",Yes
+CALL-1040,AGT-101,2025-02-10,400,"Agent: Yes, go ahead.
+Customer: Hi, my internet keeps dropping every evening. I live at 50 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user40@example.com and my number is 98765 43040.
+Agent: Okay.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: Hello? Are you still there?",Yes
+CALL-1041,AGT-102,2025-02-11,437,"Agent: Good morning, thank you for calling BrightNet, this is Rahul. How may I help you today?
+Customer: Hi, I was charged twice on my last bill. I live at 51 Maple Street.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I cannot do anything about it right now.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",No
+CALL-1042,AGT-103,2025-02-12,474,"Agent: Yes, go ahead.
+Customer: Hi, my new router has not been delivered. I live at 52 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user42@example.com and my number is 98765 43042.
+Agent: Okay.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: Hello? Are you still there?",Yes
+CALL-1043,AGT-104,2025-02-13,511,"Agent: Good morning, thank you for calling BrightNet, this is Karthik. How may I help you today?
+Customer: Hi, I cannot log in to my online account. I live at 53 Maple Street.
+Agent: I am really sorry about that, I understand how frustrating this must be for you.
+Agent: I cannot do anything about it right now.
+Agent: Is there anything else I can help with? Thank you for calling, have a great day!",No
+CALL-1044,AGT-105,2025-02-14,148,"Agent: Yes, go ahead.
+Customer: Hi, my internet keeps dropping every evening. I live at 54 Maple Street.
+Agent: Before we continue, can you confirm your full name and the email on the account?
+Customer: Sure, it is user44@example.com and my number is 98765 43044.
+Agent: Okay.
+Agent: I have fixed the issue on my side and applied a credit that will show within 24 hours.
+Customer: Hello? Are you still there?",Yes
